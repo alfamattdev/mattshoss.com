@@ -331,3 +331,6 @@ a.contact-row:hover .contact-value { color: var(--accent-ink); }
   .js .shutter[data-reveal].is-in { clip-path: inset(0); }
   .js .shutter[data-reveal].is-in img { transform: none; }
 }
+.building .lead { margin-top: 1rem; color: var(--muted); }
+.building .more { margin-top: 1.75rem; }
+.watch .more { margin-top: 1.75rem; }

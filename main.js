@@ -74,23 +74,7 @@
     update();
   }
 
-  // 5. Watch: the thumbnail becomes the player in place; the title still opens YouTube.
-  document.querySelectorAll('.video-link[data-video]').forEach((link) => {
-    const frame = link.querySelector('.video-frame');
-    if (!frame) return;
-    frame.addEventListener('click', (e) => {
-      if (link.classList.contains('is-playing')) return;
-      e.preventDefault();
-      const id = link.dataset.video;
-      const iframe = document.createElement('iframe');
-      iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
-      iframe.title = link.querySelector('.video-title')?.textContent || 'Video';
-      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-      iframe.allowFullscreen = true;
-      frame.appendChild(iframe);
-      link.classList.add('is-playing');
-    });
-  });
+  // 5. Watch: thumbnails are plain links, so a tap opens the YouTube app on a phone.
 
   // 6. Brand frame: a tap advances to the next name at once.
   const frame = document.getElementById('brand-frame');
