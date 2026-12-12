@@ -334,3 +334,10 @@ a.contact-row:hover .contact-value { color: var(--accent-ink); }
 .building .lead { margin-top: 1rem; color: var(--muted); }
 .building .more { margin-top: 1.75rem; }
 .watch .more { margin-top: 1.75rem; }
+.row-feature .row-link { background: var(--accent); color: var(--accent-ink); padding-block: 1.1rem; }
+.row-feature .row-link:hover, .row-feature .row-link:focus-visible { background: var(--accent-soft); }
+.row-feature .row-name { font-size: 1.6rem; }
+.row-feature .row-tag { color: var(--accent-ink); background: rgba(236, 235, 230, 0.16); padding: 0.1rem 0.6rem; }
+.row-feature .row-desc { color: var(--accent-ink); opacity: 0.88; }
+.row-feature .row-icon { background: var(--accent-ink); }
+@media (max-width: 36em) { .row-feature .row-name { font-size: 1.35rem; } }
